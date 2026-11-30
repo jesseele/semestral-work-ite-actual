@@ -13,4 +13,12 @@ Features
 - Display match dates, teams, competitions, and scores
 
 - Use an external football API to access match data
- 
+
+Limitations
+
+API restricted number of teams without subscription.
+Spelling and unique letters.
+
+With better API with wider selection you
+could add statistics for example: Shots/shots on target, corners etc.
+
