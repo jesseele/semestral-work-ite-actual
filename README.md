@@ -22,3 +22,8 @@ Spelling and unique letters.
 With better API with wider selection you
 could add statistics for example: Shots/shots on target, corners etc.
 
+
+Testing
+
+The testing approach and sample test cases are described in tests.md.
+
